@@ -22,6 +22,12 @@ https://github.com/user-attachments/assets/1a88be7e-7d3f-4d0a-8036-f4b4ca2c817a
 
 ## 4차 빼빼로데이 이벤트
 
+### 빼빼로데이 이벤트 시연 영상
+
+https://github.com/user-attachments/assets/317a928a-21cb-4fdb-9ccf-b9a60dcc4a0c
+
+약 39초 · 추리 미션, 미니게임, 빼빼로 타격과 방어, 이스터에그
+
 **사라진 11번째 빼빼로**는 2026년 11월 11일에 진행한 추리 이벤트입니다. 기본 캠퍼스의 18층과 옥상을 행사장으로 바꾸고, 이벤트 전용 미션룸과 미니게임을 추가했습니다. [이벤트 플레이 흐름과 화면](https://github.com/encore-ai-campus/mlo-01-p4-team2/blob/main/PRODUCT.md)
 
 **플레이 흐름** · 꾸왕이에게 의뢰 받기 → 옥상 증거분석실에서 SQL 단서 확인 → 미니게임과 빼빼로 제작 → 선물 전달 → 완료 배지와 보상 안내
