@@ -168,6 +168,15 @@ https://github.com/user-attachments/assets/317a928a-21cb-4fdb-9ccf-b9a60dcc4a0c
 
 </details>
 
+## 공식 소개 · 운영 뉴스레터 · 홍보 티저
+
+- **엔코아(Playdata) 본사 공식 블로그:** [빼빼로데이 메타버스 행사 소개](https://blog.naver.com/encore_playdata/224507002013)
+- **공식 유튜브 영상:** [플레이데이터 메타버스 관련 영상 (YouTube)](https://www.youtube.com/watch?v=zsrUN454098)
+- **빼빼로데이 운영 데이터 뉴스레터 (100% 단독 제작 · 7p):** [꾸왕이의 감사 편지 PDF 열기](assets/docs/pepero-event-newsletter.pdf)
+- **이벤트 홍보 티저 (100% 단독 기획·제작):**
+  - [빼빼로데이 오프닝 티저 — 사라진 11번째 빼빼로 (1:31)](assets/videos/pepero-opening-teaser.mp4)
+  - [빼빼로데이 이벤트 클로징 · 감사 영상 (0:17)](assets/videos/pepero-closing-teaser.mp4)
+  - [크리스마스 오프닝 티저 — 꾸왕이의 크리스마스 소원 (0:38)](assets/videos/christmas-opening-teaser.mp4)
 ## 공개 자료와 출처
 
 - [시연 영상·실행 화면·행사 결과 대시보드](docs/demo.md)
